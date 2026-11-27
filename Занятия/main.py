@@ -1,10 +1,5 @@
-def n(nums):
-    x=[]
-    y=[]
-    for i in range(0,len(nums)):
-        if nums[i] in x:
-            y.append(nums[i])
-        else:
-            x.append(nums[i])
-    nums=[*x,*y]
-    return len(x)
+target=9
+nums = [2,7,11,15]
+k=0
+for i in range (len(nums)):
+
